@@ -789,13 +789,6 @@
 				padding-left: 2.5em;
 			}
 
-			#main header {
-				display: flex;
-				flex-wrap: wrap;
-				justify-content: center;
-				align-items: flex-start;
-			}
-
 			#main header .avatar_small,
 			#main header .nav {
 				display: inline-table;
