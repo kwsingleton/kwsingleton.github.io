@@ -1,0 +1,105 @@
+<!DOCTYPE HTML>
+<!--
+	Identity by HTML5 UP
+	html5up.net | @n33co
+	Free for personal and commercial use under the CCA 3.0 license (html5up.net/license)
+-->
+<html>
+	<head>
+		<title>Kyle W Singleton Photography</title>
+		<meta charset="utf-8" />
+		<meta name="viewport" content="width=device-width, initial-scale=1" />
+		<!--[if lte IE 8]><script src="assets/js/html5shiv.js"></script><![endif]-->
+		<link rel="stylesheet" href="assets/css/main.css" />
+		<!--[if lte IE 9]><link rel="stylesheet" href="assets/css/ie9.css" /><![endif]-->
+		<!--[if lte IE 8]><link rel="stylesheet" href="assets/css/ie8.css" /><![endif]-->
+		<noscript><link rel="stylesheet" href="assets/css/noscript.css" /></noscript>
+
+		<style>
+		/* Simple layout for the three placeholder images */
+		.photos {
+			display: flex;
+			justify-content: space-between;
+			gap: 1rem;           /* space between images */
+			margin-top: 2rem;
+		}
+		.photos img {
+			width: 100%;
+			max-width: 200px;     /* keep them reasonably sized */
+			height: auto;
+			object-fit: cover;
+		}
+
+		@media screen and (max-width: 480px) {
+			.photos {
+				display: block;
+				width: 100%;
+				text-align: center;
+				margin-bottom: 1rem;
+			}
+		}
+		</style>
+	</head>
+	<body class="is-loading">
+		<!-- Wrapper -->
+			<div id="wrapper">
+
+				<!-- Main -->
+					<section id="main">
+						<header>
+							<span class="avatar">
+								<svg width="336" height="336" viewBox="0 0 336 336">
+									<defs>
+										<!-- Define the clip path (a perfect circle) -->
+										<clipPath id="roundRect">
+  											<rect x="0" y="0" width="336" height="336" rx="20" ry="20"/>
+										</clipPath>
+									</defs>
+									<!-- Apply Clip Path to Image -->
+									<image href="images/kyle_pose_milkyway.jpg" 
+										x="-2" y="-2" 
+										width="336" height="336" 
+										clip-path="url(#roundRect)" />
+								</svg>
+							</span>
+							<h1>Kyle W Singleton Photography</h1>
+						</header>
+						<section class="readable">
+							<div>
+								<h2>AZPPA 4th Gallery Showcase</h2>
+								<h3>December 2-31, 2026</h3>
+							</div>
+							<div class="photos">
+								<img src="images/BeneathTheBreakingSky-Singleton-Kyle-1-sm.jpg" alt="Beneath The Breaking Sky Photo">
+								<img src="images/WornButMighty-Singleton-Kyle-2-sm.jpg" alt="Worn But Mighty Photo">
+								<img src="images/WhereInfinitiesMeet-Singleton-Kyle-3-sm.jpg" alt="Where Infinities Meet Photo">
+							</div>
+							<div>
+								<br/>
+								<h3>Photos on display and for sale at WHAM Art Center</h3>
+								<h3>Surprise, AZ</h3>
+							</div>
+						</section>
+					</section>
+
+				<!-- Footer -->
+					<footer id="footer">
+						<ul class="copyright">
+							<li>&copy; Kyle W Singleton</li>
+							<li>Design: <a href="http://html5up.net">HTML5 UP</a></li>
+						</ul>
+					</footer>
+
+			</div>
+
+		<!-- Scripts -->
+			<!--[if lte IE 8]><script src="assets/js/respond.min.js"></script><![endif]-->
+			<script>
+				if ('addEventListener' in window) {
+					window.addEventListener('load', function() { document.body.className = document.body.className.replace(/\bis-loading\b/, ''); });
+					document.body.className += (navigator.userAgent.match(/(MSIE|rv:11\.0)/) ? ' is-ie' : '');
+				}
+			</script>
+
+	</body>
+</html>
